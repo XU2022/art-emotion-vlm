@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.Rhistory
+.RData
+.env
+art/
+results/part2_emotion_model/check/
+part1_experiment/data*/
+
+# notebook と同じ内容のため、公開しない
+*.html
